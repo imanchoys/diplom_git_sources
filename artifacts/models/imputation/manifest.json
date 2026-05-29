@@ -1,0 +1,18 @@
+{
+  "models": {
+    "model_res_mcar": "residual_cnn_mcar.keras",
+    "model_res_block": "residual_cnn_block.keras",
+    "model_block_joint": "improved_block_net.keras",
+    "models_unet_mcar.temp": "models_unet_mcar_temp.keras",
+    "models_unet_mcar.psal": "models_unet_mcar_psal.keras",
+    "models_unet_block.temp": "models_unet_block_temp.keras",
+    "models_unet_block.psal": "models_unet_block_psal.keras"
+  },
+  "arrays": {
+    "gapfill_preprocessing": "gapfill_preprocessing.npz"
+  },
+  "tables": {
+    "comparison_df": "comparison_df.csv",
+    "hybrid_strategy_df": "hybrid_strategy_df.csv"
+  }
+}

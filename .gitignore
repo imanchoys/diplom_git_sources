@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Streamlit/runtime outputs
+runs/
+.streamlit/secrets.toml
+
+# Local generated reports and renders
+render_*/
+_docx_render_*/
+*.tmp
+~$*
+
+# Large raw research archives are intentionally excluded from the source repo.
+legacy/argo_data/
+legacy/bgc_argo_data/
+legacy/bgc_artifacts/df_bgc_raw*.csv
+legacy/artifacts/df_deep.csv
+legacy/artifacts/df_deep.parquet
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

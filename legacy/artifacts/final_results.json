@@ -1,0 +1,196 @@
+{
+  "mae_mcar_pchip": 0.0033757281489670277,
+  "rmse_mcar_pchip": 0.03088279813528061,
+  "mae_mcar_res": 0.013126058503985405,
+  "rmse_mcar_res": 0.03523966297507286,
+  "mae_mcar_unet": 0.01593078300356865,
+  "rmse_mcar_unet": 0.03834914416074753,
+  "mae_block_pchip": 0.05871250852942467,
+  "rmse_block_pchip": 0.13779506087303162,
+  "mae_block_res": 0.05555972084403038,
+  "rmse_block_res": 0.10923527181148529,
+  "mae_block_unet": 0.05795624479651451,
+  "rmse_block_unet": 0.10087510198354721,
+  "mae_block_joint": 0.044844210147857666,
+  "rmse_block_joint": 0.08778782188892365,
+  "metrics_mcar_res": {
+    "temp": {
+      "mae": 0.01306880358606577,
+      "rmse": 0.04042122885584831
+    },
+    "psal": {
+      "mae": 0.013182790018618107,
+      "rmse": 0.029212476685643196
+    }
+  },
+  "metrics_mcar_unet": {
+    "temp": {
+      "mae": 0.015131841413676739,
+      "rmse": 0.04195750132203102
+    },
+    "psal": {
+      "mae": 0.016722433269023895,
+      "rmse": 0.03440240025520325
+    }
+  },
+  "metrics_block_res": {
+    "temp": {
+      "mae": 0.07613741606473923,
+      "rmse": 0.1427277773618698
+    },
+    "psal": {
+      "mae": 0.034982018172740936,
+      "rmse": 0.05910559371113777
+    }
+  },
+  "metrics_block_unet": {
+    "temp": {
+      "mae": 0.06768196076154709,
+      "rmse": 0.1248176246881485
+    },
+    "psal": {
+      "mae": 0.04823053628206253,
+      "rmse": 0.06908062100410461
+    }
+  },
+  "metrics_block_joint": {
+    "temp": {
+      "mae": 0.06329578161239624,
+      "rmse": 0.11350133270025253
+    },
+    "psal": {
+      "mae": 0.02639264427125454,
+      "rmse": 0.05030754953622818
+    }
+  },
+  "comparison_df": [
+    {
+      "scenario": "MCAR",
+      "model": "PCHIP baseline",
+      "mae": 0.0033757281489670277,
+      "rmse": 0.03088279813528061,
+      "temp_mae": 0.00486212782561779,
+      "temp_rmse": 0.03844097629189491,
+      "psal_mae": 0.0019028899259865284,
+      "psal_rmse": 0.020846260711550713,
+      "temp_accuracy": 0.991947266487717,
+      "psal_accuracy": 0.9949835027944246,
+      "overall_accuracy": 0.9934723377227783,
+      "passed_85": true
+    },
+    {
+      "scenario": "MCAR",
+      "model": "Residual CNN",
+      "mae": 0.013126058503985405,
+      "rmse": 0.03523966297507286,
+      "temp_mae": 0.01306880358606577,
+      "temp_rmse": 0.04042122885584831,
+      "psal_mae": 0.013182790018618107,
+      "psal_rmse": 0.029212476685643196,
+      "temp_accuracy": 0.9863409330297985,
+      "psal_accuracy": 0.9639081543330416,
+      "overall_accuracy": 0.9750731587409973,
+      "passed_85": true
+    },
+    {
+      "scenario": "MCAR",
+      "model": "Separate 1D U-Net",
+      "mae": 0.01593078300356865,
+      "rmse": 0.03834914416074753,
+      "temp_mae": 0.015131841413676739,
+      "temp_rmse": 0.04195750132203102,
+      "psal_mae": 0.016722433269023895,
+      "psal_rmse": 0.03440240025520325,
+      "temp_accuracy": 0.9876660663925793,
+      "psal_accuracy": 0.9629654568715912,
+      "overall_accuracy": 0.9752591848373413,
+      "passed_85": true
+    },
+    {
+      "scenario": "BLOCK",
+      "model": "PCHIP baseline",
+      "mae": 0.05871250852942467,
+      "rmse": 0.13779506087303162,
+      "temp_mae": 0.0858825072646141,
+      "temp_rmse": 0.18489998579025269,
+      "psal_mae": 0.03154251351952553,
+      "psal_rmse": 0.061538297683000565,
+      "temp_accuracy": 0.733751377001949,
+      "psal_accuracy": 0.8034912295568172,
+      "overall_accuracy": 0.7686213254928589,
+      "passed_85": false
+    },
+    {
+      "scenario": "BLOCK",
+      "model": "Residual CNN",
+      "mae": 0.05555972084403038,
+      "rmse": 0.10923527181148529,
+      "temp_mae": 0.07613741606473923,
+      "temp_rmse": 0.1427277773618698,
+      "psal_mae": 0.034982018172740936,
+      "psal_rmse": 0.05910559371113777,
+      "temp_accuracy": 0.7507838318786544,
+      "psal_accuracy": 0.7763325141937124,
+      "overall_accuracy": 0.7635581493377686,
+      "passed_85": false
+    },
+    {
+      "scenario": "BLOCK",
+      "model": "Separate 1D U-Net",
+      "mae": 0.05795624479651451,
+      "rmse": 0.10087510198354721,
+      "temp_mae": 0.06768196076154709,
+      "temp_rmse": 0.1248176246881485,
+      "psal_mae": 0.04823053628206253,
+      "psal_rmse": 0.06908062100410461,
+      "temp_accuracy": 0.773197186679095,
+      "psal_accuracy": 0.6187187526480806,
+      "overall_accuracy": 0.6959579586982727,
+      "passed_85": false
+    },
+    {
+      "scenario": "BLOCK",
+      "model": "Improved BLOCK Net",
+      "mae": 0.044844210147857666,
+      "rmse": 0.08778782188892365,
+      "temp_mae": 0.06329578161239624,
+      "temp_rmse": 0.11350133270025253,
+      "psal_mae": 0.02639264427125454,
+      "psal_rmse": 0.05030754953622818,
+      "temp_accuracy": 0.7902720108465384,
+      "psal_accuracy": 0.8511566816371494,
+      "overall_accuracy": 0.8207143545150757,
+      "passed_85": false
+    }
+  ],
+  "hybrid_strategy_df": [
+    {
+      "scenario": "MCAR",
+      "selected_model": "PCHIP baseline",
+      "mae": 0.0033757281489670277,
+      "rmse": 0.03088279813528061,
+      "temp_mae": 0.00486212782561779,
+      "temp_rmse": 0.03844097629189491,
+      "psal_mae": 0.0019028899259865284,
+      "psal_rmse": 0.020846260711550713,
+      "temp_accuracy": 0.991947266487717,
+      "psal_accuracy": 0.9949835027944246,
+      "overall_accuracy": 0.9934723377227783,
+      "passed_85": true
+    },
+    {
+      "scenario": "BLOCK",
+      "selected_model": "Improved BLOCK Net",
+      "mae": 0.044844210147857666,
+      "rmse": 0.08778782188892365,
+      "temp_mae": 0.06329578161239624,
+      "temp_rmse": 0.11350133270025253,
+      "psal_mae": 0.02639264427125454,
+      "psal_rmse": 0.05030754953622818,
+      "temp_accuracy": 0.7902720108465384,
+      "psal_accuracy": 0.8511566816371494,
+      "overall_accuracy": 0.8207143545150757,
+      "passed_85": false
+    }
+  ]
+}

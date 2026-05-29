@@ -1,0 +1,8 @@
+dataset,source,format,profiles,rows,has_lat,has_lon,has_juld,path,validation_errors,validation_warnings,catalog_profiles,preprocessed_profiles,mean_coverage,subset_batch_profiles,profiles_with_gaps,block_profiles,local_profiles,mixed_profiles
+bgc_argo_demo_small.csv,bgc,csv,12,7757,True,True,True,C:\Users\anchoys\Documents\diplom\artifacts\demo_datasets\bgc_argo_demo_small.csv,0,0,12,12,0.6024,3,12,4,5,3
+bgc_argo_demo_medium.txt,bgc,txt,36,29090,True,True,True,C:\Users\anchoys\Documents\diplom\artifacts\demo_datasets\bgc_argo_demo_medium.txt,0,0,36,36,0.6989,3,36,14,13,9
+bgc_argo_demo_large.xlsx,bgc,xlsx,72,56358,True,True,True,C:\Users\anchoys\Documents\diplom\artifacts\demo_datasets\bgc_argo_demo_large.xlsx,0,0,72,72,0.718,3,72,27,25,20
+argo_core_demo_small.csv,core,csv,12,3508,True,True,True,C:\Users\anchoys\Documents\diplom\artifacts\demo_datasets\argo_core_demo_small.csv,0,0,12,12,0.796,3,12,4,4,4
+argo_core_demo_medium.txt,core,txt,36,10919,True,True,True,C:\Users\anchoys\Documents\diplom\artifacts\demo_datasets\argo_core_demo_medium.txt,0,0,36,36,0.8004,3,36,12,12,12
+argo_core_demo_large.xlsx,core,xlsx,72,25913,True,True,True,C:\Users\anchoys\Documents\diplom\artifacts\demo_datasets\argo_core_demo_large.xlsx,0,0,72,72,0.8445,3,72,25,24,23
+argo_mixed_demo_xlarge.csv,mixed,csv,120,68141,True,True,True,C:\Users\anchoys\Documents\diplom\artifacts\demo_datasets\argo_mixed_demo_xlarge.csv,0,0,120,120,0.7612,3,120,44,41,35
